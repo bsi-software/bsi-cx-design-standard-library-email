@@ -6,7 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Next
-* Fix col-one background initial checked style-option
+* Fix col-one background-color style: initially checked style-option
+* Add dark-mode background color variable to col-one element
 
 
 ## [1.2.7] - 16.11.2026
