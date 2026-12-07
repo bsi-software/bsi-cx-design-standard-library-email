@@ -14,6 +14,7 @@
     {% set imageBorderRadius = (borderRadius ?: properties.imageBorderRadius) ?: 0 %} {# Progressive enhancement: not supported by Outlook #}
     {% set imageLineHeight = imageFontSize + 4 %}
     {% set imageMarginBottom = (marginBottom ?: properties.baseMarginBottom) ?: 12 %}
+    {% set imageInnerMarginBottom = (innerMarginBottom ?: properties.imgInnerMarginBottom) ?: 6 %}
     {% set imageWidth = (imageWidth ?: properties.imageWidth100Percent) ?: 640 %}
     {% set imageAlign = (imageAlign ?: properties.imageAlign) ?: 'align-center' %}
     {% set darkModeClass = properties.darkModeActive ? 'bsi-dm-text-color' : '' %}
@@ -24,7 +25,7 @@
         <tr>
         <td style="width: 100%;" class="bsi-image-col" valign="middle">
         
-        <img data-bsi-element-part="{{ imagePartId }}" class="bsi-image" src="{{ imageSrc }}" width="{{ imageWidth }}" alt="" style="margin-top: 0; margin-bottom: 6px; display: block; width: {{ imageWidth }}px; max-width: 100%; height:auto; border-radius: {{ imageBorderRadius }}px;" />
+        <img data-bsi-element-part="{{ imagePartId }}" class="bsi-image" src="{{ imageSrc }}" width="{{ imageWidth }}" alt="" style="margin-top: 0; margin-bottom: {{ imageInnerMarginBottom }}px; display: block; width: {{ imageWidth }}px; max-width: 100%; height:auto; border-radius: {{ imageBorderRadius }}px;" />
         <div data-bsi-element-part="{{ imageTextPartId }}" class="{{ darkModeClass }} bsi-image-text" style="font-family: {{ imageFontFamily }}; color: {{ imageTextColor }}; font-size: {{ imageFontSize }}px; line-height: {{ imageLineHeight }}px; margin-bottom: {{ imageMarginBottom }}px;"></div>
         
         </td>
