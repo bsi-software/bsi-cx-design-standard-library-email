@@ -8,7 +8,9 @@
     {% set colOneDropzoneId = dropzoneId ?: 'col-one-dropzone-GYTnrx' %}
     {% set colOneWidth = (width ?: properties.colOneWidth) ?: 660 %}
     {% set colOnePadding = (padding ?: properties.columnPadding) ?: 10 %}
+    {% set colOneBackgroundStyle = (backgroundColor ?: properties.colOneBackgroundStyle) ?: '#ffffff' %}
     {% set colOneBaseBackgroundClass = backgroundClass ?: 'bsi-col-one-base' %}
+    {% set colOneDarkModeClass = darkModeClass ?: 'bsi-dm-bg-color' %}
 
 
     <div data-bsi-element="{{ colOneElementId }}" class="bsi-col-one {{ colOneBaseBackgroundClass }}">
@@ -17,7 +19,7 @@
         <tr>
         <td class="bsi-col-one-td-column" style="width: {{ colOneWidth }}px; padding: {{ colOnePadding }}px;" valign="top">
         <![endif]-->
-        <div class="bsi-column" style="width: 100%; max-width: {{ colOneWidth }}px; display: inline-block; vertical-align: top; background-color: {{ colOneBackgroundStyle }}">
+        <div class="bsi-column {{ colOneDarkModeClass }}" style="width: 100%; max-width: {{ colOneWidth }}px; display: inline-block; vertical-align: top; background-color: {{ colOneBackgroundStyle }}">
             <div style="padding: {{ colOnePadding }}px;" data-bsi-dropzone="{{ colOneDropzoneId }}">
                 {% block col_one_dropzone %}
                 {% endblock %}
